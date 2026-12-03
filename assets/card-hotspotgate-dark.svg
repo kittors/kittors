@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="204" viewBox="0 0 430 204" fill="none" role="img" aria-label="HotspotGate (10 stars)">
+  <title>HotspotGate (10 stars)</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .mono { font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-variant-numeric: tabular-nums; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+    
+      @keyframes waveEmit {
+        0% { transform: scale(0.75); opacity: 0.7; }
+        100% { transform: scale(1.75); opacity: 0; }
+      }
+      .wave-r { transform-box: fill-box; transform-origin: center; }
+      .w1 { animation: waveEmit 2.6s 0s ease-out infinite; }
+      .w2 { animation: waveEmit 2.6s 1.3s ease-out infinite; }
+    
+  </style>
+  
+    <rect x="6.5" y="0.5" width="417" height="191" rx="14" fill="#15171c" stroke="#282c36" stroke-width="1"/>
+
+    <!-- Top Language & Stats Row -->
+    <circle cx="33" cy="30" r="4" fill="#9568ff"/>
+    <text x="43" y="34" class="sans" font-size="11.5" font-weight="500" fill="#8d93a0">Kotlin  ·  Android Gateway</text>
+
+    <path transform="translate(339.68,24) scale(0.76)" d="M8 .6l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 11.73l-4.36 2.3.83-4.86L.94 5.73l4.88-.71L8 .6z" fill="#e8b339"/>
+    <text x="353.68" y="34" class="mono" font-size="12" font-weight="600" fill="#f3f4f6">10</text>
+    <g transform="translate(380.56,24) scale(0.75)" stroke="#8d93a0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="4" cy="3.2" r="1.7"/>
+    <circle cx="12" cy="3.2" r="1.7"/>
+    <circle cx="8" cy="12.8" r="1.7"/>
+    <path d="M4 5v1.6c0 1.4 1 2.2 4 2.4m4-4v1.6c0 1.4-1 2.2-4 2.4v2.1"/>
+  </g>
+    <text x="394.56" y="34" class="mono" font-size="12" font-weight="500" fill="#b4b8c2">2</text>
+
+    <!-- Repo Name -->
+    <text x="28" y="63" class="sans" font-size="19" font-weight="700" letter-spacing="-0.02em" fill="#f3f4f6">HotspotGate</text>
+
+    <!-- Balanced 3-Line Description (strictly inside x=28..396) -->
+    <text x="28" y="87" class="sans" font-size="12.6" fill="#b4b8c2">Turns an idle Android phone into an always-on Wi-Fi</text><text x="28" y="106" class="sans" font-size="12.6" fill="#b4b8c2">hotspot gateway with boot auto-start, self-healing</text><text x="28" y="125" class="sans" font-size="12.6" fill="#b4b8c2">drops, traffic analytics, and a local LAN web panel.</text>
+
+    <!-- Semantic Micro-Motion Strip -->
+    
+      <rect x="28" y="142" width="374" height="30" rx="8" fill="#1c1f26" stroke="#2c313d" stroke-width="1"/>
+      <circle cx="46" cy="157" r="6" stroke="#30d158" stroke-width="1.2" fill="none" class="wave-r w1"/>
+      <circle cx="46" cy="157" r="6" stroke="#30d158" stroke-width="1.2" fill="none" class="wave-r w2"/>
+      <circle cx="46" cy="157" r="2.8" fill="#30d158"/>
+      <text x="60" y="161" class="mono" font-size="10" fill="#b4b8c2">always-on gateway</text>
+      <text x="390" y="161" text-anchor="end" class="mono" font-size="10" fill="#8d93a0">LAN Web Panel</text>
+    
+  
+</svg>

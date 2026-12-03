@@ -1,151 +1,86 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=26&duration=2800&pause=1400&color=58A6FF&center=true&vCenter=true&width=560&height=46&lines=yr;self-hosted+AI+infra;CliRelay+%C2%B7+Lyra+%C2%B7+Mycelia" alt="yr" />
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="yr (@kittors) — Independent systems and AI infrastructure engineer" src="./assets/hero-light.svg" width="860" />
+</picture>
+
+<p>
+  <a href="#flagship-projects">Flagship</a> &nbsp;·&nbsp;
+  <a href="#recently-shipped">Recently&nbsp;Shipped</a> &nbsp;·&nbsp;
+  <a href="#engineering-capabilities">Capabilities</a> &nbsp;·&nbsp;
+  <a href="#live-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="https://kittors.github.io/Satin/site/">Satin&nbsp;UI</a> &nbsp;·&nbsp;
+  <a href="https://x.com/KittorsY41334">X</a> &nbsp;·&nbsp;
+  <a href="mailto:yuan364299311@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  合肥 · 喜欢尝试新事物，写代码。<br>
-  现在在做 self-hosted AI 基础设施，和自己用的 coding agent。
-</p>
+</div>
 
-<p align="center">
-  <a href="mailto:yuan364299311@gmail.com">email</a>
-  ·
-  <a href="https://x.com/KittorsY41334">x.com/KittorsY41334</a>
-  ·
-  <a href="https://github.com/kittors?tab=followers">followers</a>
-</p>
+### Flagship Projects
 
----
+<div align="center">
 
-### 项目
+<a href="https://github.com/kittors/CliRelay"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/flagship-clirelay-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/flagship-clirelay-light.svg" /><img alt="CliRelay: Self-hosted AI gateway for coding CLIs" src="./assets/flagship-clirelay-light.svg" width="860" /></picture></a><br /><a href="https://github.com/kittors/Lyra"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-lyra-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-lyra-light.svg" /><img alt="Lyra: Standalone cross-device coding agent" src="./assets/card-lyra-light.svg" width="430" /></picture></a><a href="https://github.com/kittors/deepseek-web-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-deepseek-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-deepseek-light.svg" /><img alt="deepseek-web-api: Local OpenAI-compatible API bridge" src="./assets/card-deepseek-light.svg" width="430" /></picture></a><br /><a href="https://github.com/kittors/codeProxy"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-codeproxy-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-codeproxy-light.svg" /><img alt="codeProxy: Official management console for CliRelay" src="./assets/card-codeproxy-light.svg" width="430" /></picture></a><a href="https://github.com/kittors/HotspotGate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-hotspotgate-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-hotspotgate-light.svg" /><img alt="HotspotGate: Always-on Android Wi-Fi hotspot gateway" src="./assets/card-hotspotgate-light.svg" width="430" /></picture></a>
 
-<table>
-  <tr>
-    <td align="right" width="92">
-      <a href="https://github.com/kittors/CliRelay">
-        <img src="https://img.shields.io/github/stars/kittors/CliRelay?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=f0c14b" alt="CliRelay stars" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/kittors/CliRelay"><b>CliRelay</b></a>
-      · Go
-      <br>
-      <sub>给 coding CLI 用的自建 AI 网关，一个 endpoint 接 OpenAI / Claude / Gemini / Codex</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="right">
-      <a href="https://github.com/kittors/codeProxy">
-        <img src="https://img.shields.io/github/stars/kittors/codeProxy?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=f0c14b" alt="codeProxy stars" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/kittors/codeProxy"><b>codeProxy</b></a>
-      · TypeScript
-      <br>
-      <sub>CliRelay 的前端管理面板</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="right">
-      <a href="https://github.com/kittors/sonar-probe">
-        <img src="https://img.shields.io/github/stars/kittors/sonar-probe?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=f0c14b" alt="Sonar stars" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/kittors/sonar-probe"><b>Sonar</b></a>
-      · TypeScript · Go
-      <br>
-      <sub>卡片式 VPS 探针，流量拆到进程与对端 IP，封禁带预检和二次确认</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="right">
-      <a href="https://github.com/kittors/AgentFlow">
-        <img src="https://img.shields.io/github/stars/kittors/AgentFlow?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=f0c14b" alt="AgentFlow stars" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/kittors/AgentFlow"><b>AgentFlow</b></a>
-      · Go
-      <br>
-      <sub>agent 工作流</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="right">
-      <a href="https://github.com/kittors/deepseek-web-api">
-        <img src="https://img.shields.io/github/stars/kittors/deepseek-web-api?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=f0c14b" alt="deepseek-web-api stars" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/kittors/deepseek-web-api"><b>deepseek-web-api</b></a>
-      · TypeScript
-      <br>
-      <sub>DeepSeek Web 会话转成本地 OpenAI 兼容 API</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="right">
-      <a href="https://github.com/kittors/HotspotGate">
-        <img src="https://img.shields.io/github/stars/kittors/HotspotGate?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=f0c14b" alt="HotspotGate stars" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/kittors/HotspotGate"><b>HotspotGate</b></a>
-      · Kotlin
-      <br>
-      <sub>闲置 Android 变成常开 Wi-Fi 热点网关</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="right">
-      <a href="https://github.com/kittors/Mycelia">
-        <img src="https://img.shields.io/github/stars/kittors/Mycelia?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=f0c14b" alt="Mycelia stars" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/kittors/Mycelia"><b>Mycelia</b></a>
-      · TypeScript
-      <br>
-      <sub>AI coding agent 的长期记忆，换工具不用重来</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="right">
-      <a href="https://github.com/kittors/Lyra">
-        <img src="https://img.shields.io/github/stars/kittors/Lyra?style=flat-square&label=%E2%98%85&labelColor=0d1117&color=f0c14b" alt="Lyra stars" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/kittors/Lyra"><b>Lyra</b></a>
-      · TypeScript
-      <br>
-      <sub>自己配模型的独立 code agent，桌面和移动共用会话</sub>
-    </td>
-  </tr>
-</table>
+</div>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,go,python,react,nextjs,nodejs,electron,sqlite,docker,linux" alt="stack" />
-</p>
+### Recently Shipped
 
----
+<div align="center">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=kittors&show_icons=true&theme=github_dark&hide_border=true&hide=issues&include_all_commits=true" />
-    <img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api?username=kittors&show_icons=true&theme=default&hide_border=true&hide=issues&include_all_commits=true" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kittors&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
-    <img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kittors&layout=compact&theme=default&hide_border=true&langs_count=6" alt="Top langs" />
-  </picture>
-</p>
+<a href="https://github.com/kittors/Satin"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/spotlight-satin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/spotlight-satin-light.svg" /><img alt="Satin: Restraint-first UI design system and Go native GPU ecosystem" src="./assets/spotlight-satin-light.svg" width="860" /></picture></a><br /><a href="https://github.com/kittors/agy-session-spotlight"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-agy-spotlight-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-agy-spotlight-light.svg" /><img alt="agy-session-spotlight: Antigravity live session telemetry plugin" src="./assets/card-agy-spotlight-light.svg" width="430" /></picture></a><a href="https://github.com/kittors/agy-memory-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-agy-memory-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-agy-memory-light.svg" /><img alt="agy-memory-guard: macOS memory and FD leak guard plugin" src="./assets/card-agy-memory-light.svg" width="430" /></picture></a><br /><a href="https://github.com/kittors/openEggle"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-openeggle-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-openeggle-light.svg" /><img alt="openEggle: Local-first native GPU desktop asset collector" src="./assets/card-openeggle-light.svg" width="430" /></picture></a><a href="https://github.com/kittors/Narriva"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-narriva-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-narriva-light.svg" /><img alt="Narriva: macOS native local-first AI document workbench" src="./assets/card-narriva-light.svg" width="430" /></picture></a><br /><a href="https://github.com/kittors/claude-usage-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-claude-usage-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-claude-usage-light.svg" /><img alt="claude-usage-monitor: Minimal macOS menu bar app for Claude Code usage" src="./assets/card-claude-usage-light.svg" width="430" /></picture></a><a href="https://github.com/kittors/AirPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-airpulse-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-airpulse-light.svg" /><img alt="AirPulse: Offline-first control panel for ZTE 5G pocket Wi-Fi" src="./assets/card-airpulse-light.svg" width="430" /></picture></a>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kittors/kittors/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/kittors/kittors/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
+</div>
+
+<details>
+<summary><b>More notable repositories</b> &nbsp;·&nbsp; satin-mygo, Lyra-Plugins, sonar-probe, AgentFlow, cf-sub-worker, Mycelia, freshbox</summary>
+
+<br />
+
+| Repository | Stack | Focus |
+| :--- | :--- | :--- |
+| [**satin-mygo**](https://github.com/kittors/satin-mygo) | `Go · GPU` | Native Go GPU port of the Satin design system via MyGo (zero WebView, zero CGO, Metal / D3D11 / OpenGL). |
+| [**Lyra-Plugins**](https://github.com/kittors/Lyra-Plugins) | `JavaScript` | Hourly-synced plugin marketplace index and schema specification powering Lyra. |
+| [**sonar-probe**](https://github.com/kittors/sonar-probe) | `TypeScript · Go` | Card-based VPS probe attributing live traffic to processes and peer IPs, with preflight and two-step IP blocking. |
+| [**AgentFlow**](https://github.com/kittors/AgentFlow) | `Go` | Lightweight multi-step agent workflow orchestration runtime written in Go. |
+| [**cf-sub-worker**](https://github.com/kittors/cf-sub-worker) | `Workers · KV` | Serverless subscription aggregator with visual rule-based routing on Cloudflare Workers and KV. |
+| [**Mycelia**](https://github.com/kittors/Mycelia) | `TypeScript · MCP` | Local-first long-term memory layer shared across Claude Code, Codex, and OpenCode via MCP. |
+| [**freshbox**](https://github.com/kittors/freshbox) | `Go · TUI` | Fast interactive terminal UI for provisioning a fresh macOS development machine in minutes. |
+
+</details>
+
+### Engineering Capabilities
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/capabilities-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/capabilities-light.svg" />
+  <img alt="Engineering Capabilities across AI Infrastructure, Coding Agents, Design Systems, and Systems" src="./assets/capabilities-light.svg" width="860" />
+</picture>
+
+</div>
+
+### Live Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+  <img alt="Live Contribution Rhythm and Primary Code Language Distribution" src="./assets/activity-light.svg" width="860" />
+</picture>
+
+<br />
+<br />
+
+<sub>
+  Cards adapt natively to GitHub light &amp; dark themes and refresh daily via GitHub Actions.<br />
+  <a href="mailto:yuan364299311@gmail.com">yuan364299311@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://x.com/KittorsY41334">x.com/KittorsY41334</a> &nbsp;·&nbsp;
+  <a href="https://github.com/kittors?tab=repositories">All&nbsp;repositories</a>
+</sub>
+
+</div>

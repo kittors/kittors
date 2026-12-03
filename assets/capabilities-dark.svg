@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="248" viewBox="0 0 860 248" fill="none" role="img" aria-label="Engineering Capabilities">
+  <title>Engineering Capabilities</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .mono { font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-variant-numeric: tabular-nums; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+    
+  </style>
+  
+    <rect x="6.5" y="0.5" width="847" height="247" rx="14" fill="#15171c" stroke="#282c36" stroke-width="1"/>
+    
+    <g transform="translate(28, 22)">
+      <rect x="0" y="0" width="394" height="94" rx="10" fill="#1c1f26" stroke="#2c313d" stroke-width="1"/>
+      <text x="16" y="24" class="mono" font-size="10.5" font-weight="600" fill="#7f8694">01</text>
+      <text x="38" y="24" class="sans" font-size="13.5" font-weight="600" fill="#f3f4f6">AI Infrastructure &amp; Gateways</text>
+      <text x="16" y="45" class="sans" font-size="12" fill="#b4b8c2">Multi-tenant LLM gateways, protocol translation,</text>
+      <text x="16" y="61" class="sans" font-size="12" fill="#b4b8c2">spend quotas, automatic failover &amp; Chrome CDP.</text>
+      <text x="16" y="81" class="mono" font-size="10.5" fill="#8d93a0">Go  ·  TypeScript  ·  OpenAI / Claude / Gemini APIs</text>
+    </g>
+    <g transform="translate(438, 22)">
+      <rect x="0" y="0" width="394" height="94" rx="10" fill="#1c1f26" stroke="#2c313d" stroke-width="1"/>
+      <text x="16" y="24" class="mono" font-size="10.5" font-weight="600" fill="#7f8694">02</text>
+      <text x="38" y="24" class="sans" font-size="13.5" font-weight="600" fill="#f3f4f6">Coding Agents &amp; IDE Tooling</text>
+      <text x="16" y="45" class="sans" font-size="12" fill="#b4b8c2">Cross-device coding agents, MCP memory layers,</text>
+      <text x="16" y="61" class="sans" font-size="12" fill="#b4b8c2">real-time telemetry &amp; macOS runtime guards.</text>
+      <text x="16" y="81" class="mono" font-size="10.5" fill="#8d93a0">Electron  ·  React Native  ·  MCP  ·  Antigravity</text>
+    </g>
+    <g transform="translate(28, 132)">
+      <rect x="0" y="0" width="394" height="94" rx="10" fill="#1c1f26" stroke="#2c313d" stroke-width="1"/>
+      <text x="16" y="24" class="mono" font-size="10.5" font-weight="600" fill="#7f8694">03</text>
+      <text x="38" y="24" class="sans" font-size="13.5" font-weight="600" fill="#f3f4f6">Design Systems &amp; Native UI</text>
+      <text x="16" y="45" class="sans" font-size="12" fill="#b4b8c2">Restraint-first token architecture, 60fps motion,</text>
+      <text x="16" y="61" class="sans" font-size="12" fill="#b4b8c2">zero-CGO Go GPU UI kits &amp; native macOS apps.</text>
+      <text x="16" y="81" class="mono" font-size="10.5" fill="#8d93a0">Satin UI  ·  MyGo GPU  ·  Swift  ·  W3C DTCG</text>
+    </g>
+    <g transform="translate(438, 132)">
+      <rect x="0" y="0" width="394" height="94" rx="10" fill="#1c1f26" stroke="#2c313d" stroke-width="1"/>
+      <text x="16" y="24" class="mono" font-size="10.5" font-weight="600" fill="#7f8694">04</text>
+      <text x="38" y="24" class="sans" font-size="13.5" font-weight="600" fill="#f3f4f6">Systems, Edge &amp; Hardware</text>
+      <text x="16" y="45" class="sans" font-size="12" fill="#b4b8c2">Serverless Workers routing, always-on Android</text>
+      <text x="16" y="61" class="sans" font-size="12" fill="#b4b8c2">hotspot daemons, 5G AT consoles &amp; Go TUIs.</text>
+      <text x="16" y="81" class="mono" font-size="10.5" fill="#8d93a0">Cloudflare Workers  ·  Kotlin  ·  Docker  ·  Linux</text>
+    </g>
+  
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="228" viewBox="0 0 860 228" fill="none" role="img" aria-label="Satin Design System &amp; Native Go GPU Ecosystem">
+  <title>Satin Design System &amp; Native Go GPU Ecosystem</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .mono { font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-variant-numeric: tabular-nums; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+    
+    @keyframes pillSlide {
+      0%, 18% { transform: translateX(0px); }
+      45%, 68% { transform: translateX(52px); }
+      95%, 100% { transform: translateX(0px); }
+    }
+    @keyframes rangeSweep {
+      0%, 15% { transform: translateX(0px); }
+      50%, 65% { transform: translateX(72px); }
+      100% { transform: translateX(0px); }
+    }
+    .satin-seg { animation: pillSlide 5.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .satin-knob { animation: rangeSweep 5.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  
+  </style>
+  
+    <rect x="6.5" y="0.5" width="847" height="215" rx="14" fill="#15171c" stroke="#282c36" stroke-width="1"/>
+
+    <text x="36" y="36" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#8d93a0">RECENTLY SHIPPED  ·  DESIGN SYSTEM</text>
+    <text x="486" y="36" text-anchor="end" class="mono" font-size="11.5" fill="#8d93a0">Updated Nov 2026</text>
+
+    <text x="36" y="72" class="sans" font-size="26" font-weight="700" letter-spacing="-0.025em" fill="#f3f4f6">Satin</text>
+    <text x="108" y="72" class="sans" font-size="13.5" fill="#8d93a0">Restraint-first UI &amp; Go GPU ecosystem</text>
+
+    <text x="36" y="100" class="sans" font-size="13.2" fill="#b4b8c2">Smooth, lustrous, and never loud. A zero-dependency Web UI</text><text x="36" y="120" class="sans" font-size="13.2" fill="#b4b8c2">system with 69 contracts, 9 framework bindings, 148 Solar</text><text x="36" y="140" class="sans" font-size="13.2" fill="#b4b8c2">icons, and an anti-AI-slop auditor paired with Go GPU kits.</text>
+
+    <line x1="36" y1="168" x2="486" y2="168" stroke="#262a34" stroke-width="1"/>
+    <text x="36" y="191" class="mono" font-size="11" fill="#8d93a0">Web: Satin  ·  Go GPU: satin-mygo (zero CGO)  ·  App: openEggle</text>
+
+    <!-- Right Satin Craft Interactive Preview -->
+    <rect x="512" y="20" width="322" height="176" rx="11" fill="#1c1f26" stroke="#2c313d" stroke-width="1"/>
+    <text x="530" y="40" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#7f8694">SATIN SURFACE &amp; MOTION</text>
+
+    <!-- Dual Mini Theme Swatches (calibrated for both light and dark balance) -->
+    <rect x="530" y="52" width="138" height="46" rx="8" fill="#ededf2" stroke="#d2d4dc" stroke-width="1"/>
+    <circle cx="546" cy="69" r="4" fill="#1d1d1f"/>
+    <rect x="556" y="66" width="50" height="5" rx="2.5" fill="#1d1d1f" opacity="0.82"/>
+    <rect x="556" y="77" width="80" height="4" rx="2" fill="#6e6e73" opacity="0.45"/>
+    <text x="656" y="71" text-anchor="end" class="mono" font-size="9" font-weight="500" fill="#52525b">Light</text>
+
+    <rect x="678" y="52" width="138" height="46" rx="8" fill="#111318" stroke="#343946" stroke-width="1"/>
+    <circle cx="694" cy="69" r="4" fill="#f5f5f7"/>
+    <rect x="704" y="66" width="50" height="5" rx="2.5" fill="#f5f5f7" opacity="0.85"/>
+    <rect x="704" y="77" width="80" height="4" rx="2" fill="#9a9ea8" opacity="0.5"/>
+    <text x="804" y="71" text-anchor="end" class="mono" font-size="9" font-weight="500" fill="#a6acb8">Dark</text>
+
+    <!-- Smooth Segmented Control + Slider Micro-Motion -->
+    <rect x="530" y="112" width="110" height="28" rx="7" fill="#252934"/>
+    <rect x="533" y="115" width="52" height="22" rx="5" fill="#1c1f26" stroke="#2c313d" stroke-width="0.8" class="satin-seg"/>
+    <text x="559" y="129.5" text-anchor="middle" class="sans" font-size="10" font-weight="600" fill="#f3f4f6">Web</text>
+    <text x="611" y="129.5" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#8d93a0">MyGo</text>
+
+    <rect x="656" y="124" width="160" height="4" rx="2" fill="#252934"/>
+    <g class="satin-knob">
+      <rect x="656" y="124" width="54" height="4" rx="2" fill="#f3f4f6" opacity="0.72"/>
+      <circle cx="710" cy="126" r="6" fill="#f3f4f6"/>
+      <circle cx="710" cy="126" r="2.2" fill="#15171c"/>
+    </g>
+
+    <text x="530" y="176" class="mono" font-size="9.8" fill="#8d93a0">0 deps  ·  69 contracts  ·  60fps compositor</text>
+  
+</svg>
