@@ -34,7 +34,7 @@
     <circle cx="8" cy="12.8" r="1.7"/>
     <path d="M4 5v1.6c0 1.4 1 2.2 4 2.4m4-4v1.6c0 1.4-1 2.2-4 2.4v2.1"/>
   </g>
-    <text x="394.56" y="34" class="mono" font-size="12" font-weight="500" fill="#45454a">2</text>
+    <text x="394.56" y="34" class="mono" font-size="12" font-weight="500" fill="#45454a">3</text>
 
     <!-- Repo Name -->
     <text x="28" y="63" class="sans" font-size="19" font-weight="700" letter-spacing="-0.02em" fill="#1d1d1f">HotspotGate</text>
