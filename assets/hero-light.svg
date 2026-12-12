@@ -52,15 +52,15 @@
     <g class="fade-3">
       
       <g transform="translate(36, 182)">
-        <text x="0" y="0" class="mono" font-size="16" font-weight="600" fill="#1d1d1f">1,294</text>
+        <text x="0" y="0" class="mono" font-size="16" font-weight="600" fill="#1d1d1f">1,297</text>
         <text x="0" y="18" class="sans" font-size="11.5" font-weight="400" fill="#68686f">Total stars</text>
       </g>
       <g transform="translate(155, 182)">
-        <text x="0" y="0" class="mono" font-size="16" font-weight="600" fill="#1d1d1f">9,584</text>
+        <text x="0" y="0" class="mono" font-size="16" font-weight="600" fill="#1d1d1f">9,589</text>
         <text x="0" y="18" class="sans" font-size="11.5" font-weight="400" fill="#68686f">Contributions / yr</text>
       </g>
       <g transform="translate(274, 182)">
-        <text x="0" y="0" class="mono" font-size="16" font-weight="600" fill="#1d1d1f">202</text>
+        <text x="0" y="0" class="mono" font-size="16" font-weight="600" fill="#1d1d1f">201</text>
         <text x="0" y="18" class="sans" font-size="11.5" font-weight="400" fill="#68686f">Total forks</text>
       </g>
       <g transform="translate(393, 182)">
