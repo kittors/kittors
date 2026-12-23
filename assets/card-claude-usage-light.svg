@@ -18,7 +18,7 @@
     <circle cx="33" cy="27" r="3.8" fill="#F05138"/>
     <text x="43" y="31" class="sans" font-size="11.5" font-weight="500" fill="#68686f">Swift  ·  macOS Menu Bar</text>
     <path transform="translate(380.56,21) scale(0.76)" d="M8 .6l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 11.73l-4.36 2.3.83-4.86L.94 5.73l4.88-.71L8 .6z" fill="#b26a00"/>
-       <text x="402" y="31" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#1d1d1f">8</text>
+       <text x="402" y="31" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#1d1d1f">9</text>
 
     <!-- Repo Title -->
     <text x="28" y="59" class="sans" font-size="17.5" font-weight="700" letter-spacing="-0.02em" fill="#1d1d1f">claude-usage-monitor</text>
